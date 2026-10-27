@@ -321,7 +321,7 @@ declare namespace purchase {
             inventoryUOM: string;
             /** 单位换算率 */
             uomRate: number;
-            /** 库存数量 */
+            /** 库存单位数量 */
             inventoryQuantity: number;
             /** 仓库 */
             warehouse: string;
@@ -579,7 +579,7 @@ declare namespace purchase {
             inventoryUOM: string;
             /** 单位换算率 */
             uomRate: number;
-            /** 库存数量 */
+            /** 库存单位数量 */
             inventoryQuantity: number;
             /** 仓库 */
             warehouse: string;
@@ -899,7 +899,7 @@ declare namespace purchase {
             inventoryUOM: string;
             /** 单位换算率 */
             uomRate: number;
-            /** 库存数量 */
+            /** 库存单位数量 */
             inventoryQuantity: number;
             /** 仓库 */
             warehouse: string;
@@ -1155,7 +1155,7 @@ declare namespace purchase {
             inventoryUOM: string;
             /** 单位换算率 */
             uomRate: number;
-            /** 库存数量 */
+            /** 库存单位数量 */
             inventoryQuantity: number;
             /** 仓库 */
             warehouse: string;
@@ -1465,7 +1465,7 @@ declare namespace purchase {
             inventoryUOM: string;
             /** 单位换算率 */
             uomRate: number;
-            /** 库存数量 */
+            /** 库存单位数量 */
             inventoryQuantity: number;
             /** 仓库 */
             warehouse: string;
@@ -1780,7 +1780,7 @@ declare namespace purchase {
             inventoryUOM: string;
             /** 单位换算率 */
             uomRate: number;
-            /** 库存数量 */
+            /** 库存单位数量 */
             inventoryQuantity: number;
             /** 仓库 */
             warehouse: string;
@@ -2111,7 +2111,7 @@ declare namespace purchase {
             inventoryUOM: string;
             /** 单位换算率 */
             uomRate: number;
-            /** 库存数量 */
+            /** 库存单位数量 */
             inventoryQuantity: number;
             /** 仓库 */
             warehouse: string;
@@ -2434,7 +2434,7 @@ declare namespace purchase {
             inventoryUOM: string;
             /** 单位换算率 */
             uomRate: number;
-            /** 库存数量 */
+            /** 库存单位数量 */
             inventoryQuantity: number;
             /** 价格 */
             price: number;
@@ -2662,7 +2662,7 @@ declare namespace purchase {
             inventoryUOM: string;
             /** 单位换算率 */
             uomRate: number;
-            /** 库存数量 */
+            /** 库存单位数量 */
             inventoryQuantity: number;
             /** 仓库 */
             warehouse: string;
@@ -2922,7 +2922,7 @@ declare namespace purchase {
             inventoryUOM: string;
             /** 单位换算率 */
             uomRate: number;
-            /** 库存数量 */
+            /** 库存单位数量 */
             inventoryQuantity: number;
             /** 仓库 */
             warehouse: string;
@@ -3184,7 +3184,7 @@ declare namespace purchase {
             inventoryUOM: string;
             /** 单位换算率 */
             uomRate: number;
-            /** 库存数量 */
+            /** 库存单位数量 */
             inventoryQuantity: number;
             /** 仓库 */
             warehouse: string;
@@ -4003,11 +4003,11 @@ declare namespace purchase {
             get uomRate(): number;
             /** 设置-单位换算率 */
             set uomRate(value: number);
-            /** 映射的属性名称-库存数量 */
+            /** 映射的属性名称-库存单位数量 */
             static PROPERTY_INVENTORYQUANTITY_NAME: string;
-            /** 获取-库存数量 */
+            /** 获取-库存单位数量 */
             get inventoryQuantity(): number;
-            /** 设置-库存数量 */
+            /** 设置-库存单位数量 */
             set inventoryQuantity(value: number);
             /** 映射的属性名称-仓库 */
             static PROPERTY_WAREHOUSE_NAME: string;
@@ -4799,11 +4799,11 @@ declare namespace purchase {
             get uomRate(): number;
             /** 设置-单位换算率 */
             set uomRate(value: number);
-            /** 映射的属性名称-库存数量 */
+            /** 映射的属性名称-库存单位数量 */
             static PROPERTY_INVENTORYQUANTITY_NAME: string;
-            /** 获取-库存数量 */
+            /** 获取-库存单位数量 */
             get inventoryQuantity(): number;
-            /** 设置-库存数量 */
+            /** 设置-库存单位数量 */
             set inventoryQuantity(value: number);
             /** 映射的属性名称-仓库 */
             static PROPERTY_WAREHOUSE_NAME: string;
@@ -5759,11 +5759,11 @@ declare namespace purchase {
             get uomRate(): number;
             /** 设置-单位换算率 */
             set uomRate(value: number);
-            /** 映射的属性名称-库存数量 */
+            /** 映射的属性名称-库存单位数量 */
             static PROPERTY_INVENTORYQUANTITY_NAME: string;
-            /** 获取-库存数量 */
+            /** 获取-库存单位数量 */
             get inventoryQuantity(): number;
-            /** 设置-库存数量 */
+            /** 设置-库存单位数量 */
             set inventoryQuantity(value: number);
             /** 映射的属性名称-仓库 */
             static PROPERTY_WAREHOUSE_NAME: string;
@@ -6535,11 +6535,11 @@ declare namespace purchase {
             get uomRate(): number;
             /** 设置-单位换算率 */
             set uomRate(value: number);
-            /** 映射的属性名称-库存数量 */
+            /** 映射的属性名称-库存单位数量 */
             static PROPERTY_INVENTORYQUANTITY_NAME: string;
-            /** 获取-库存数量 */
+            /** 获取-库存单位数量 */
             get inventoryQuantity(): number;
-            /** 设置-库存数量 */
+            /** 设置-库存单位数量 */
             set inventoryQuantity(value: number);
             /** 映射的属性名称-仓库 */
             static PROPERTY_WAREHOUSE_NAME: string;
@@ -7455,11 +7455,11 @@ declare namespace purchase {
             get uomRate(): number;
             /** 设置-单位换算率 */
             set uomRate(value: number);
-            /** 映射的属性名称-库存数量 */
+            /** 映射的属性名称-库存单位数量 */
             static PROPERTY_INVENTORYQUANTITY_NAME: string;
-            /** 获取-库存数量 */
+            /** 获取-库存单位数量 */
             get inventoryQuantity(): number;
-            /** 设置-库存数量 */
+            /** 设置-库存单位数量 */
             set inventoryQuantity(value: number);
             /** 映射的属性名称-仓库 */
             static PROPERTY_WAREHOUSE_NAME: string;
@@ -8404,11 +8404,11 @@ declare namespace purchase {
             get uomRate(): number;
             /** 设置-单位换算率 */
             set uomRate(value: number);
-            /** 映射的属性名称-库存数量 */
+            /** 映射的属性名称-库存单位数量 */
             static PROPERTY_INVENTORYQUANTITY_NAME: string;
-            /** 获取-库存数量 */
+            /** 获取-库存单位数量 */
             get inventoryQuantity(): number;
-            /** 设置-库存数量 */
+            /** 设置-库存单位数量 */
             set inventoryQuantity(value: number);
             /** 映射的属性名称-仓库 */
             static PROPERTY_WAREHOUSE_NAME: string;
@@ -9400,11 +9400,11 @@ declare namespace purchase {
             get uomRate(): number;
             /** 设置-单位换算率 */
             set uomRate(value: number);
-            /** 映射的属性名称-库存数量 */
+            /** 映射的属性名称-库存单位数量 */
             static PROPERTY_INVENTORYQUANTITY_NAME: string;
-            /** 获取-库存数量 */
+            /** 获取-库存单位数量 */
             get inventoryQuantity(): number;
-            /** 设置-库存数量 */
+            /** 设置-库存单位数量 */
             set inventoryQuantity(value: number);
             /** 映射的属性名称-仓库 */
             static PROPERTY_WAREHOUSE_NAME: string;
@@ -10333,11 +10333,11 @@ declare namespace purchase {
             get uomRate(): number;
             /** 设置-单位换算率 */
             set uomRate(value: number);
-            /** 映射的属性名称-库存数量 */
+            /** 映射的属性名称-库存单位数量 */
             static PROPERTY_INVENTORYQUANTITY_NAME: string;
-            /** 获取-库存数量 */
+            /** 获取-库存单位数量 */
             get inventoryQuantity(): number;
-            /** 设置-库存数量 */
+            /** 设置-库存单位数量 */
             set inventoryQuantity(value: number);
             /** 映射的属性名称-价格 */
             static PROPERTY_PRICE_NAME: string;
@@ -11009,11 +11009,11 @@ declare namespace purchase {
             get uomRate(): number;
             /** 设置-单位换算率 */
             set uomRate(value: number);
-            /** 映射的属性名称-库存数量 */
+            /** 映射的属性名称-库存单位数量 */
             static PROPERTY_INVENTORYQUANTITY_NAME: string;
-            /** 获取-库存数量 */
+            /** 获取-库存单位数量 */
             get inventoryQuantity(): number;
-            /** 设置-库存数量 */
+            /** 设置-库存单位数量 */
             set inventoryQuantity(value: number);
             /** 映射的属性名称-仓库 */
             static PROPERTY_WAREHOUSE_NAME: string;
@@ -11790,11 +11790,11 @@ declare namespace purchase {
             get uomRate(): number;
             /** 设置-单位换算率 */
             set uomRate(value: number);
-            /** 映射的属性名称-库存数量 */
+            /** 映射的属性名称-库存单位数量 */
             static PROPERTY_INVENTORYQUANTITY_NAME: string;
-            /** 获取-库存数量 */
+            /** 获取-库存单位数量 */
             get inventoryQuantity(): number;
-            /** 设置-库存数量 */
+            /** 设置-库存单位数量 */
             set inventoryQuantity(value: number);
             /** 映射的属性名称-仓库 */
             static PROPERTY_WAREHOUSE_NAME: string;
@@ -12586,11 +12586,11 @@ declare namespace purchase {
             get uomRate(): number;
             /** 设置-单位换算率 */
             set uomRate(value: number);
-            /** 映射的属性名称-库存数量 */
+            /** 映射的属性名称-库存单位数量 */
             static PROPERTY_INVENTORYQUANTITY_NAME: string;
-            /** 获取-库存数量 */
+            /** 获取-库存单位数量 */
             get inventoryQuantity(): number;
-            /** 设置-库存数量 */
+            /** 设置-库存单位数量 */
             set inventoryQuantity(value: number);
             /** 映射的属性名称-仓库 */
             static PROPERTY_WAREHOUSE_NAME: string;
@@ -12945,7 +12945,7 @@ declare namespace purchase {
             /** 计算规则 */
             protected compute(context: ibas.BusinessRuleContextCommon): void;
         }
-        /** 业务规则-计算库存数量 */
+        /** 业务规则-计算库存单位数量 */
         class BusinessRuleCalculateInventoryQuantity extends materials.bo.BusinessRuleCalculateInventoryQuantity {
         }
         /** 业务规则-反向折扣（1 - %） */
@@ -14380,9 +14380,7 @@ declare namespace purchase {
             choosePurchaseQuoteItemWarehouseEvent: Function;
             /** 选择采购报价-行 单位 */
             choosePurchaseQuoteItemUnitEvent: Function;
-            /** 选择采购报价-行物料批次事件 */
             choosePurchaseQuoteItemMaterialBatchEvent: Function;
-            /** 选择采购报价-行物料序列事件 */
             choosePurchaseQuoteItemMaterialSerialEvent: Function;
             /** 选择采购报价-一揽子协议事件 */
             choosePurchaseQuoteBlanketAgreementEvent: Function;

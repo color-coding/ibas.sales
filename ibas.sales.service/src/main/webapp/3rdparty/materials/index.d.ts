@@ -1659,6 +1659,10 @@ declare namespace materials {
             organization: string;
             /** 质检方案 */
             qcSchema: string;
+            /** 税收分类编码 */
+            taxClassCode: string;
+            /** 开票商品名称 */
+            invoiceItemName: string;
             /** 可用量（库存+已订购-已承诺） */
             onAvailable(): number;
         }
@@ -4135,7 +4139,7 @@ declare namespace materials {
             inventoryUOM: string;
             /** 单位换算率 */
             uomRate: number;
-            /** 库存数量 */
+            /** 库存单位数量 */
             inventoryQuantity: number;
             /** 拣配状态 */
             pickingStatus: emPickingStatus;
@@ -7250,6 +7254,18 @@ declare namespace materials {
             get qcSchema(): string;
             /** 设置-质检方案 */
             set qcSchema(value: string);
+            /** 映射的属性名称-税收分类编码 */
+            static PROPERTY_TAXCLASSCODE_NAME: string;
+            /** 获取-税收分类编码 */
+            get taxClassCode(): string;
+            /** 设置-税收分类编码 */
+            set taxClassCode(value: string);
+            /** 映射的属性名称-开票商品名称 */
+            static PROPERTY_INVOICEITEMNAME_NAME: string;
+            /** 获取-开票商品名称 */
+            get invoiceItemName(): string;
+            /** 设置-开票商品名称 */
+            set invoiceItemName(value: string);
             /** 初始化数据 */
             protected init(): void;
             /** 重置 */
@@ -12794,11 +12810,11 @@ declare namespace materials {
             get uomRate(): number;
             /** 设置-单位换算率 */
             set uomRate(value: number);
-            /** 映射的属性名称-库存数量 */
+            /** 映射的属性名称-库存单位数量 */
             static PROPERTY_INVENTORYQUANTITY_NAME: string;
-            /** 获取-库存数量 */
+            /** 获取-库存单位数量 */
             get inventoryQuantity(): number;
-            /** 设置-库存数量 */
+            /** 设置-库存单位数量 */
             set inventoryQuantity(value: number);
             /** 映射的属性名称-拣配状态 */
             static PROPERTY_PICKINGSTATUS_NAME: string;
@@ -14317,16 +14333,16 @@ declare namespace materials {
         /** 模块业务对象工厂 */
         const boFactory: ibas.BOFactory;
         function baseMaterial(target: GoodsIssueLine | GoodsReceiptLine | InventoryTransferLine | InventoryTransferRequestLine, source: materials.bo.IMaterial | materials.bo.IProduct): void;
-        /** 业务规则-计算库存数量 */
+        /** 业务规则-计算库存单位数量 */
         class BusinessRuleCalculateInventoryQuantity extends ibas.BusinessRuleCommon {
             /**
              * 构造方法
-             * @param inventoryQuantity 属性-库存数量
+             * @param inventoryQuantity 属性-库存单位数量
              * @param quantity          属性-数量
              * @param uomRate           属性-换算率
              */
             constructor(inventoryQuantity: string, quantity: string, uomRate: string);
-            /** 库存数量 */
+            /** 库存单位数量 */
             inventoryQuantity: string;
             /** 数量 */
             quantity: string;
@@ -16034,7 +16050,7 @@ declare namespace materials {
             /** 显示扩展视图 */
             showExtendedView(view: ibas.View): void;
             /** 关闭扩展视图 */
-            closeExtendedViewEvent?: Function;
+            closeExtendedViewEvent: Function;
         }
         /** 物料连接服务映射 */
         class MaterialLinkServiceMapping extends ibas.BOLinkServiceMapping {
